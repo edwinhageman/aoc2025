@@ -53,9 +53,6 @@ public class Day01 {
 
             if (dial > 0) {
                 zeros = dial / 100;
-                if (prevDial < 0) {
-                    zeros++;
-                }
 
                 dial %= 100;
             }
